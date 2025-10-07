@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-wrap: pretty;
+}
+
+:root {
+  --primaryColor: #be9c79;
+  --secondaryColor: #666666;
+  --tertiaryColor: #343A40;
+  --darkColor: #212529;
+  --lightColor: #fff;
+  --regularFont: 1.6rem;
+  --headingFont: 2.5rem;
+  --ffPrimary: "Nunito Sans", sans-serif;
+  --ffSecondary: "Merienda", cursive;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  font-family: var(--ffPrimary);
+  color: var(--darkColor);
+  font-size: var(--regularFont);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  background-color: var(--primaryColor);
+  color: var(--lightColor);
+  line-height: 0.8;
+  cursor: pointer;
+  border: none;
+  padding: 1.5rem 3rem;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--darkColor);
+  color: var(--lightColor);
+  transition: background-color 0.2s ease;
+}
+
+.heroSection {
+  background: linear-gradient(90deg, white, transparent 70%), url(./assets/images/home-bg.jpg);
+  padding: 33rem 0rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.formGroup input:focus {
+  outline: 3px solid rgb(152, 217, 255);
+}
+

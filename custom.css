@@ -1,0 +1,23 @@
+h1,
+h2 {
+    font-family: var(--ffSecondary);
+}
+
+h3,
+p {
+    font-family: var(--ffPrimary);
+}
+
+i {
+    color: var(--lightColor);
+}
+
+span {
+    color: var(--primaryColor);
+}
+
+.contactIconsCardHeader {
+    background-color: var(--primaryColor);
+    height: 70px;
+    width: 70px;
+}

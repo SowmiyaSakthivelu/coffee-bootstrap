@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- project title -->
+    <title>Coffee shop website using bootstrap</title>
+    <!-- Favorite icon -->
+    <link rel="shortcut icon" href="./assets/images/logo.png" type="image/x-icon">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+    <!-- bootstrap link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- css link -->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./custom.css">
+    <!-- Font Awsome CND Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="w-100 h-auto">
+        <nav class="navbar navbar-expand-lg fixed-top bg-body-tertiary">
+            <div class="container ps-5">
+              <a class="navbar-brand" href="#">
+                  <img src="./assets/images/logo.png" alt="" style="width: 50px;height: 50px; ">
+              </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse justify-content-end p-5" id="navbarNav">
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">About</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">Menu</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">Gallery</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">Team</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active pe-4 fs-2 fw-medium" aria-current="page" href="#">Contact</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        <div class="heroSection">
+            <!--2.component-->
+            <div class="container">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                        <!--5.column-->
+                        <div
+                            class="heroSectionBoxone d-flex flex-column  align-items-center justify-content-center text-center ">
+                            <!--6.subColumn-->
+                            <h1 class="fs-1 fw-bold text-dark">Coffee Heaven</h1>
+                            <p class="fs-4  fw-normal text-body">Lorem Ipsum, Dolor Sit Amet Consectetur
+                                Adipisicing Elit. Adipisci Ipsa Id Vero
+                                Perferendis, Reiciendis Dolores!</p>
+                            <button class="fs-2 fw-normal">About Us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="w-100 h-auto">
+        <!--1.parenContainer-->
+        <section class="menu py-3">
+            <!--2.component-->
+            <div class="container">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                        <!--5.column-->
+                        <div class="menuBoxone d-flex justify-content-center align-items-center w-100 h-100">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/about-img.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                        <!--5.column-->
+                        <div class="menuBox d-flex flex-column justify-content-center align-items-start w-100 h-100 ">
+                            <h2 class="fs-1 fw-bold text-dark"> A Cup Of Coffee Can Complete Your Day</h2>
+                            <p class="fs-4  fw-normal text-body py-2">Lorem Ipsum, Dolor Sit Amet Consectetur
+                                Adipisicing Elit. Pariatur, Esse Corrupti.
+                                Incidunt Fuga Sit Numquam Est Consequatur Provident Ipsa Quidem! Lorem</p>
+                            <button class="fs-2 fw-normal">Our Menu</button>
+                        </div>
+                        <!--6.subColumn-->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="facility py-3">
+            <!--2.component-->
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                        <div
+                            class="headingBox w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/heading-img.jpg" alt="" style="width:180px;height:40px;">
+                            <h2 class="fs-1 fw-bold text-dark d-flex justify-content-center align-items-center ">Our
+                                Facility</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mx-1">
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <div
+                            class=" facilityCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/icon-1.png" alt="">
+                        </div>
+                        <div
+                            class=" facilityCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center text-center">
+                            <h3 class="fs-2 text-dark pt-4 pb-1">Varieties Of Coffee</h3>
+                            <p class="fw-normal text-light-emphasis">Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing
+                                Elit.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <div
+                            class=" facilityCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/icon-2.png" alt="">
+                        </div>
+                        <div
+                            class=" facilityCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center text-center">
+                            <h3 class="fs-2 text-dark pt-4 pb-1">Coffee Beans</h3>
+                            <p class="fw-normal text-light-emphasis">Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing
+                                Elit.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <div
+                            class="facilityCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/icon-3.png" alt="">
+                        </div>
+                        <div
+                            class=" facilityCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center text-center">
+                            <h3 class="fs-2 text-dark pt-4 pb-1">Breakfast And Sweets</h3>
+                            <p class="fw-normal text-light-emphasis">Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing
+                                Elit.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <div
+                            class="facilityCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/icon-4.png" alt="">
+                        </div>
+                        <div
+                            class=" facilityCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center text-center">
+                            <h3 class="fs-2 text-dark pt-4 pb-1">Ready To Go Coffee</h3>
+                            <p class="fw-normal text-light-emphasis">Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing
+                                Elit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="popularMenu py-3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/heading-img.jpg" alt="" style="width:180px;height:40px;">
+                            <h2 class="fs-1 fw-bold text-dark d-flex justify-content-center align-items-center">Popular
+                                Menu</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mx-5">
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-1.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Love You Coffee</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-2.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Cappuccino</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-3.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Mocha Coffee</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-4.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Frappuccino</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-5.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Black Coffee</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 py-3">
+                        <div
+                            class="popularMenuCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <img src="./assets/images/menu-6.png" class="img-fluid" alt="">
+                        </div>
+                        <div
+                            class="popularMenuCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">Love Heart Coffee</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallery py-3">
+            <!--2.component-->
+            <div class="container ">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                        <!--5.column-->
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/heading-img.jpg" alt="heading-img"
+                                style="width:180px;height:40px;">
+                            <h2 class="fs-1 fw-bold text-dark d-flex justify-content-center align-items-center">Our
+                                Gallery</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row ">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-1.jpg" class="img-fluid" alt="gallery-1">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-2.jpg" class="img-fluid" alt="gallery-2">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-3.jpg" class="img-fluid" alt="gallery-3">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-4.jpg" class="img-fluid" alt="gallery-4">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-5.jpg" class="img-fluid" alt="gallery-5">
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-auto d-flex flex-column justify-content-center align-items-center py-4 px-3">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/gallery-6.jpg" class="img-fluid" alt="gallery-6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="team py-3">
+            <!--2.component-->
+            <div class="container">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                        <!--5.column-->
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/heading-img.jpg" alt="heading-img"
+                                style="width:180px;height:40px;">
+                            <h2 class="fs-1 fw-bold text-dark d-flex justify-content-center align-items-center">Our Team
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mx-5">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class=" teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-1.jpg" class="img-fluid" alt="our-team-1">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class="teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-2.jpg" class="img-fluid" alt="our-team-2">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class="teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-3.jpg" class="img-fluid" alt="our-team-3">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class="teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-4.jpg" class="img-fluid" alt="our-team-4">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class="teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-5.jpg" class="img-fluid" alt="our-team-5">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-4 px-4 py-3">
+                        <!--5.column-->
+                        <div
+                            class="teamCardHeader w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/our-team-6.jpg" class="img-fluid" alt="our-team-6">
+                        </div>
+                        <div
+                            class=" teamCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <h3 class="fs-2 text-body fw-normal">John Deo</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <!--Parent Container-->
+        <div class="contact py-3">
+            <!--2.component-->
+            <div class="container">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                        <!--5.column-->
+                        <div class="w-auto h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/heading-img.jpg" alt="heading-img"
+                                style="width:180px;height:40px;">
+                            <h2 class="fs-1 fw-bold text-dark d-flex justify-content-center align-items-center">Contact
+                                Us</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-6 d-flex justify-content-center align-items-center">
+                        <!--5.column-->
+                        <div class="w-100 h-auto text-center">
+                            <!--6.subColumn-->
+                            <img src="./assets/images/contact-img (1).jpg" class="img-fluid" alt="contact-img(1)"
+                                style="width:540px;height:700px;">
+                        </div>
+                    </div>
+                    <div
+                        class="col-12 col-sm-12 col-md-6 col-lg-6 d-flex flex-column justify-content-center align-items-center ">
+                        <!--5.column-->
+                        <div class="w-100 h-auto text-center  border border-secondary">
+                            <!--6.subColumn-->
+                            <form action="submit" method="post">
+                                <h3 class="fs-1 fw-semibold my-4  ">Book A Table</h3>
+                                <div
+                                    class="formGroup d-flex flex-column align-items-center justify-content-center mb-5 fs-1 px-4 ">
+                                    <label for="name"></label>
+                                    <input type="text" id="name" name="username" placeholder="Enter Your Name"
+                                        class="w-100 p-3 ">
+                                </div>
+                                <div
+                                    class="formGroup d-flex flex-column align-items-center justify-content-center mb-5 fs-1 px-4">
+                                    <label for="number"> </label>
+                                    <input type="number" id="number" name="phone number" placeholder="Enter Your Number"
+                                        class="w-100 p-3">
+                                </div>
+                                <div
+                                    class="formGroup d-flex flex-column align-items-center justify-content-center mb-5 fs-1 px-4">
+                                    <label for="guests"></label>
+                                    <input type="number" id="guests" name="no of guests" placeholder="How Many Guests"
+                                        class="w-100 p-3">
+                                </div>
+                                <button class="fs-2 fw-medium mb-5" type="submit">Send message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contactIcons pt-3 ">
+            <!--2.component-->
+            <div class="container">
+                <!--3.componentContainer-->
+                <div class="row">
+                    <!--4.row-->
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <!--5.column-->
+                        <div
+                            class="w-100 h-100 d-flex flex-column justify-content-center align-items-center text-center">
+                            <!--6.subColumn-->
+                            <div
+                                class="contactIconsCardHeader d-flex justify-content-center align-items-center rounded-circle">
+                                <i class="fa-solid fa-envelope fs-1 "></i>
+                            </div>
+                            <div
+                                class="contactIconsCardMain  d-flex flex-column justify-content-center align-items-center pt-5">
+                                <h3 class="fs-2  fw-normal text-dark">Our Email</h3>
+                                <p class="fs-2 fw-normal text-dark">Shaakshi@Gmail.Com</p>
+                                <p class="fs-2 fw-normal text-dark">Hyhy@Gmail.Com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <!--5.column-->
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <div
+                                class="contactIconsCardHeader d-flex justify-content-center align-items-center rounded-circle">
+                                <i class="fa-solid fa-clock fs-1 "></i>
+                            </div>
+                            <div
+                                class="contactIconsCardMain  d-flex flex-column justify-content-center align-items-center pt-5">
+                                <h3 class="fs-2 fw-normal text-dark">Opening Hours</h3>
+                                <p class="fs-2 fw-normal text-dark">07:00am To 09:00pm</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <!--5.column-->
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <div
+                                class="contactIconsCardHeader d-flex justify-content-center align-items-center rounded-circle">
+                                <i class="fa-solid fa-location-dot fs-1"></i>
+                            </div>
+                            <div
+                                class="contactIconsCardMain  d-flex flex-column justify-content-center align-items-center pt-5">
+                                <h3 class="fs-2  fw-normal  text-dark">Shop Location</h3>
+                                <p class="fs-2 fw-normal text-dark">Mumbai, India- 400101</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3">
+                        <!--5.column-->
+                        <div class="w-100 h-auto d-flex flex-column justify-content-center align-items-center">
+                            <!--6.subColumn-->
+                            <div
+                                class="contactIconsCardHeader d-flex justify-content-center align-items-center rounded-circle">
+                                <i class="fa-solid fa-phone fs-1"></i>
+
+                            </div>
+                            <div
+                                class="contactIconsCardMain  d-flex flex-column justify-content-center align-items-center pt-5">
+                                <h3 class="fs-2 fw-normal text-dark">Our Number</h3>
+                                <p class="fs-2 fw-normal text-dark">+91-123-456-7890</p>
+                                <p class="fs-2 fw-normal text-dark"> +91-111-222-3333</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row border-top border-dark mt-5 mx-5">
+                <!--4.row-->
+                <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                    <!--5.column-->
+                    <div
+                        class=" contactIconsCardMain w-100 h-auto d-flex flex-column justify-content-center align-items-center text-center">
+                        <!--6.subColumn-->
+                        <p class="fs-2 fw-normal text-dark mt-4">© Copyright @ 2022 By <span> Mr. Web Designer </span> |
+                            All Rights Reserved</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
